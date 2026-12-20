@@ -25,21 +25,24 @@ class GuilhermeBodnar:
         self.mission = "Building Secure architectures"
 
     def execute_routine(self):
+        return "Bridging the gap between Code and Security."
+```
 
-📂 DIRECTORY_TREE: ~/skills/
+### 📂 DIRECTORY_TREE: `~/skills/`
 
-root@bodnar:~/arsenal# tree -a
+```text
+root@bodnar:~/skills# tree -a
 .
 ├── 💻_coding_languages
 │   ├── 🐍_scripting: [ python, bash ]
-│   ├── ⚙️_core: [ java, c++, c]
+│   ├── ⚙️_core: [ java, c++, c ]
 │   └── 🌐_web: [ typeScript, nodejs, tailwind css ]
 │
 ├── 🗄️_data_&_cloud
 │   ├── ☁️_providers: [ oracle_cloud ]
-│   └── 💾_databases: [ sql, noqsl ]
+│   └── 💾_databases: [ sql, nosql ]
 │
-├──  📡_network_infrastructure
+├── 📡_network_infrastructure
 │   ├── hardware: [ mikrotik, huawei, starlink ]
 │   └── protocols: [ ipsec, openvpn, wireguard, vlans ]
 │
@@ -52,8 +55,6 @@ root@bodnar:~/arsenal# tree -a
     ├── version_control: [ git, github ]
     ├── editors: [ vs_code ]
     └── studying: [ udemy, fortinet - NSE1/NSE2 ]
-    
-return "Bridging the gap between Code and Security."
 ```
 ## Platforms:
 
