@@ -58,7 +58,8 @@ root@bodnar:~/skills# tree -a
 ```
 ## Platforms:
 
-<img src="https://tryhackme-badges.s3.amazonaws.com/guilhermebodnar.png" alt="TryHackMe badge" />
+<img src="https://cdn-images.tryhackme.com/public-profile/Bodnar/badge-dark-e8aad83c9429.png" alt="Bodnar's TryHackMe badge" width="400">
+
 
 ## Contacts:
 
