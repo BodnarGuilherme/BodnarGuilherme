@@ -25,8 +25,6 @@ class GuilhermeBodnar:
         self.mission = "Building Secure architectures"
 
     def execute_routine(self):
-        return "Bridging the gap between Code and Security."
-
 
 📂 DIRECTORY_TREE: ~/skills/
 
@@ -54,9 +52,12 @@ root@bodnar:~/arsenal# tree -a
     ├── version_control: [ git, github ]
     ├── editors: [ vs_code ]
     └── studying: [ udemy, fortinet - NSE1/NSE2 ]
+    
+return "Bridging the gap between Code and Security."
 ```
 ## Platforms:
-<img src="https://tryhackme-badges.s3.amazonaws.com/guilhermebodnar.png" alt="Your Image Badge" />
+
+<img src="https://tryhackme-badges.s3.amazonaws.com/guilhermebodnar.png" alt="TryHackMe badge" />
 
 ## Contacts:
 
@@ -67,5 +68,4 @@ root@bodnar:~/arsenal# tree -a
     <a href="https://www.discordapp.com/users/363682599509688320" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
   </div>
 
-
-   ![Snake animation](https://github.com/bodnarguilherme/bodnarguilherme/blob/output/github-contribution-grid-snake.svg)
+  ![Snake animation](https://raw.githubusercontent.com/bodnarguilherme/bodnarguilherme/output/github-contribution-grid-snake.svg)
