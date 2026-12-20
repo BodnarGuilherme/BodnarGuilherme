@@ -19,11 +19,12 @@
 ```python
 class GuilhermeBodnar:
     def __init__(self):
-        self.role = "Trainee - PRF (Federal Highway Police)"
-        self.division = "Technology & Communication"
+        self.role = "IT & Networks → Offensive Security"
         self.focus = ["Cybersecurity", "Hardening", "Development", "Networks"]
         self.mission = "Building Secure architectures"
-
+        self.experience = [
+            "IT Intern @ PRF (Federal Highway Police) - Technology & Communication",
+        ]
     def execute_routine(self):
         return "Bridging the gap between Code and Security."
 ```
