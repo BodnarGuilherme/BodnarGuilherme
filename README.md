@@ -67,6 +67,7 @@ root@bodnar:~/skills# tree -a
   <div>
     <a href="https://x.com/Bodnargui" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
     <a href="https://www.reddit.com/user/gbOffSec/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"></a>
+    <a href="https://profile.hackthebox.com/profile/01a29121-7059-7574-8bd3-7defc10abcc5" target="_blank"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
     <a href="https://www.instagram.com/bodnargui/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
     <a href = "mailto:guilhermebodnar@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/guilherme-bodnar-8a71a2213/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
@@ -74,6 +75,7 @@ root@bodnar:~/skills# tree -a
   </div>
 
 <picture>
+  
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BodnarGuilherme/BodnarGuilherme/output/github-contribution-grid-snake-dark.svg">
   <img alt="Snake animation" src="https://raw.githubusercontent.com/BodnarGuilherme/BodnarGuilherme/output/github-contribution-grid-snake.svg">
 </picture>
