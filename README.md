@@ -25,6 +25,7 @@ class GuilhermeBodnar:
         self.experience = [
             "IT Intern @ PRF (Federal Highway Police) - Technology & Communication",
         ]
+
     def execute_routine(self):
         return "Bridging the gap between Code and Security."
 ```
@@ -62,10 +63,10 @@ root@bodnar:~/skills# tree -a
 <img src="https://cdn-images.tryhackme.com/public-profile/Bodnar/badge-dark-e8aad83c9429.png" alt="Bodnar's TryHackMe badge" width="400">
 
 
-## Contacts:
+## Socials:
 
   <div>
-    <a href="https://x.com/Bodnargui" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+    <a href="https://x.com/GbOffsec" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
     <a href="https://www.reddit.com/user/gbOffSec/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white"></a>
     <a href="https://profile.hackthebox.com/profile/01a29121-7059-7574-8bd3-7defc10abcc5" target="_blank"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
     <a href="https://www.instagram.com/bodnargui/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
