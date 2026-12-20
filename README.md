@@ -71,4 +71,7 @@ root@bodnar:~/skills# tree -a
     <a href="https://www.discordapp.com/users/363682599509688320" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
   </div>
 
-  ![Snake animation](https://raw.githubusercontent.com/bodnarguilherme/bodnarguilherme/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BodnarGuilherme/BodnarGuilherme/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/BodnarGuilherme/BodnarGuilherme/output/github-contribution-grid-snake.svg">
+</picture>
